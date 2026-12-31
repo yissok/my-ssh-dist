@@ -1,0 +1,28 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1",
+  "app": "my-ssh",
+  "global": "__sveltekit_iiy33p",
+  "start": "_app/immutable/entry/start.BA4LnsBC.js",
+  "appEntry": "_app/immutable/entry/app.Cm3MFYmj.js",
+  "styles": [],
+  "scripts": [
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/vendor/browser-console.js"
+  ],
+  "preloads": [
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/entry/start.BA4LnsBC.js",
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/chunks/DvYPwSpJ.js",
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/chunks/BaORK7yU.js",
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/entry/app.Cm3MFYmj.js",
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/chunks/CTE5VFXa.js",
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/chunks/DhAtx4wB.js",
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/chunks/BQnMPD3w.js",
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/nodes/0.NgJX4dYZ.js",
+    "https://yissok.github.io/my-ssh-dist/releases/5c64c182dcf6976225fb49fc0890fe18d0fb12f9-52940154497-1/_app/immutable/chunks/CbGc4Ya1.js"
+  ],
+  "social": {
+    "title": "My Ssh",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover"
+}
